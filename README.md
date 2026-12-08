@@ -70,6 +70,4 @@ A responsive weather dashboard built with HTML, CSS, and JavaScript, powered by 
 
 - TypeScript Learning Cache
 
-**Status:**  Upcoming ⏳
-
-**Note:** TypeScript will begin after completing the planned development and improvements of Atmos.
+**Status:**  In progress ⏳
