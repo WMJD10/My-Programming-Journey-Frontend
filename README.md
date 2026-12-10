@@ -159,7 +159,19 @@ Completed the TypeScript course and documented the learning process through code
 
 ---
 
-### 04 — React
+### 04 — Frontend Tooling
+
+**Status:** In progress.
+
+This stage documents the tools that support frontend development while keeping HTML, CSS, JavaScript, and TypeScript at the center of the work.
+
+**Current topics:** Vite and ESLint.
+
+- [Explore the Frontend Tooling Learning Cache](./learning-cache/Frontend-Tooling/)
+
+---
+
+### 05 — React
 
 **Status:** Upcoming.
 
@@ -177,7 +189,8 @@ My-Programming-Journey-Frontend/
 ├── learning-cache/
 │   ├── Full HTML-CSS/
 │   ├── Full-JS/
-│   └── Full-TS/
+│   ├── Full-TS/
+│   └── Frontend-Tooling/
 │
 ├── missions/
 │   └── HTML-Missions/
