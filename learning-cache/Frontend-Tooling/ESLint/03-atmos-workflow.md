@@ -31,6 +31,8 @@ The current configuration checks the TypeScript source and project configuration
 
 This is a temporary migration decision, not a permanent way to avoid checking application code.
 
+The TypeScript parser is provided by the local `typescript-eslint` package. It allows ESLint to understand TypeScript syntax such as `interface`, type annotations, and `type` declarations.
+
 ## Migration goal
 
 As each JavaScript module becomes a TypeScript module:

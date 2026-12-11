@@ -28,3 +28,7 @@ They solve different problems and can work together.
 ## Current scope
 
 The current Atmos setup checks the new TypeScript source and configuration files. The old JavaScript modules and Service Worker are temporarily excluded until they are migrated and can receive proper environment-specific rules.
+
+## TypeScript version compatibility
+
+Atmos uses TypeScript 5.9.x locally because the current `typescript-eslint` parser supports TypeScript versions below 6.1. A newer global TypeScript installation can still be used for separate experiments, but the project's local version controls the npm scripts and keeps the ESLint parser compatible.
